@@ -2,63 +2,63 @@
  "source": "MMTC-PAMP price list",
  "currency": "INR",
  "pricesInclude": "taxes",
- "listTime": "2026-12-14T10:02:02+05:30",
- "checkedAt": "2026-12-14T19:07:06+05:30",
+ "listTime": "2026-12-15T10:16:02+05:30",
+ "checkedAt": "2026-12-15T16:28:04+05:30",
  "gold": [
   {
    "grams": 5,
-   "price": 71280.0,
-   "priceExTax": 69203.88,
+   "price": 70920.0,
+   "priceExTax": 68854.37,
    "product": "5 gm Gold 999.9 Minted Coin Love Forever Minted Card"
   },
   {
    "grams": 10,
-   "price": 142340.0,
-   "priceExTax": 138194.17,
+   "price": 141610.0,
+   "priceExTax": 137485.44,
    "product": "10 gm Gold 999.9 Minted Bar Rose Minted Card"
   },
   {
    "grams": 20,
-   "price": 284340.0,
-   "priceExTax": 276058.25,
+   "price": 282880.0,
+   "priceExTax": 274640.78,
    "product": "20 gm Gold 999.9 Minted Coin Shankh Laxmi Minted Card (Box)"
   },
   {
    "grams": 50,
-   "price": 697880.0,
-   "priceExTax": 677553.4,
+   "price": 694290.0,
+   "priceExTax": 674067.96,
    "product": "50 gm Gold 999.9 Minted Bar Lotus Minted Card"
   },
   {
    "grams": 100,
-   "price": 1394390.0,
-   "priceExTax": 1353776.7,
+   "price": 1387220.0,
+   "priceExTax": 1346815.53,
    "product": "100 gm Gold 999.9 Minted Bar Lotus Minted Card (923)"
   }
  ],
  "silver": [
   {
    "grams": 10,
-   "price": 2200.0,
-   "priceExTax": 2135.92,
+   "price": 2160.0,
+   "priceExTax": 2097.09,
    "product": "10 gm Silver 999.9 Minted Coin Ganesh Laxmi Minted Card"
   },
   {
    "grams": 50,
-   "price": 9380.0,
-   "priceExTax": 9106.8,
+   "price": 9200.0,
+   "priceExTax": 8932.04,
    "product": "50 gm Silver 999.9 Minted Coin Ganesh Laxmi Minted Card"
   },
   {
    "grams": 100,
-   "price": 17900.0,
-   "priceExTax": 17378.64,
+   "price": 17560.0,
+   "priceExTax": 17048.54,
    "product": "100 gm Silver 999.9 Casted Bar"
   },
   {
    "grams": 1000,
-   "price": 177510.0,
-   "priceExTax": 172339.81,
+   "price": 174060.0,
+   "priceExTax": 168990.29,
    "product": "1 Kg Silver 999.9 Casted Bar"
   }
  ]
